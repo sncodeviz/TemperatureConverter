@@ -9,6 +9,10 @@ A simple, menu-driven C++ application that converts temperatures between Celsius
 - Absolute-zero temperature validation.
 - Results formatted to two decimal places.
 
+## Application Preview
+
+![Temperature Converter Demo](temperature-converter-demo.png)
+
 ## Technologies
 - C++
 - C++17
